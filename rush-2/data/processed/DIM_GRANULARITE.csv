@@ -1,0 +1,5 @@
+﻿id_granularite,granularite,description
+1,Hourly,Ventes enregistrées par heure
+2,Daily,Ventes enregistrées par jour
+3,Weekly,Ventes enregistrées par semaine
+4,Monthly,Ventes enregistrées par mois

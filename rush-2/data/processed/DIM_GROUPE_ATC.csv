@@ -1,0 +1,9 @@
+﻿id_groupe_atc,code_atc,code_anatomique,groupe_anatomique,type_therapeutique,description,exemples_substances,niveau_atc
+1,M01AB,M,Musculo-skeletal system,AINS - dérivés de l'acide acétique,Anti-inflammatoires et antirhumatismaux non stéroïdiens (AINS).,"Diclofénac, Indométacine",4
+2,M01AE,M,Musculo-skeletal system,AINS - dérivés de l'acide propionique,Anti-inflammatoires non stéroïdiens couramment utilisés.,"Ibuprofène, Naproxène, Kétoprofène",4
+3,N02BA,N,Nervous system,Analgésiques - salicylés,Analgésiques et antipyrétiques de la famille des salicylés.,Aspirine (acide acétylsalicylique),4
+4,N02BE,N,Nervous system,Anilides,Analgésiques et antipyrétiques de la famille des anilides.,"Paracétamol (Doliprane, Dafalgan), Propacétamol",4
+5,N05B,N,Nervous system,Anxiolytiques,Médicaments psycholeptiques utilisés pour traiter l'anxiété.,Benzodiazépines,3
+6,N05C,N,Nervous system,Hypnotiques et sédatifs,Médicaments psycholeptiques induisant le sommeil ou le calme.,"Mélatonine, Zopiclone, Barbituriques",3
+7,R03,R,Respiratory system,Médicaments des syndromes obstructifs des voies aériennes,Traitements de l'asthme et de la BPCO.,"Salbutamol (Ventoline), Corticoïdes inhalés",2
+8,R06,R,Respiratory system,Antihistaminiques à usage systémique,Médicaments principalement utilisés contre les allergies.,"Cétirizine, Loratadine, Desloratadine",2
